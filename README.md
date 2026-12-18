@@ -40,15 +40,9 @@ Projects I build and maintain independently.
 | [**SecFusionAgent**](https://github.com/jiale-li-orion/SecFusionAgent) | An agent-oriented security project. |
 | [**dsh-meshfin**](https://github.com/jiale-li-orion/dsh-meshfin) | A multi-device capability runtime and personal workbench for persistent agents. |
 
-## Open-source engineering
+## Engineering
 
-I also work with existing systems rather than only building standalone projects. A few public examples:
-
-- [Inference execution architecture](https://github.com/wuwangwoad/inference-service/pull/102) — reorganized execution responsibilities around Pipeline, Stage, Scheduling, Workers, Model Runner, and communication.
-- [Resident inference and shared speech execution](https://github.com/wuwangwoad/inference-service/pull/106) — integrated persistent inference stages and shared speech-processing resources.
-- [Execution coordination and stage readiness](https://github.com/wuwangwoad/inference-service/pull/125) · [Stage readiness](https://github.com/wuwangwoad/inference-service/pull/126) · [AD integration](https://github.com/wuwangwoad/inference-service/pull/127) · [mainline integration](https://github.com/wuwangwoad/inference-service/pull/128).
-
-These links show the public parts of my engineering work. Other work takes place in private environments and is intentionally not described in implementation-level detail.
+I spend much of my time building and improving AI infrastructure, including work that cannot be shared publicly. I keep private implementation details private, and use this profile to highlight independently accessible projects and ideas.
 
 ## How I think
 
