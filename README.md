@@ -8,8 +8,7 @@
   <sub>Communications Engineering · AI · ML Systems</sub>
   <br /><br />
   <a href="https://jiale-li-orion.github.io/">Personal site</a> &nbsp;·&nbsp;
-  <a href="https://github.com/jiale-li-orion?tab=repositories">Repositories</a> &nbsp;·&nbsp;
-  <a href="mailto:b25011115@njupt.edu.cn">Email</a>
+  <a href="https://github.com/jiale-li-orion?tab=repositories">Repositories</a>
 </div>
 
 ---
