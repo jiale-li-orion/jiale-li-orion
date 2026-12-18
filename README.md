@@ -1,32 +1,73 @@
-# Orion
+<!-- Orion profile · original visual identity -->
+<div align="center">
+  <img src="assets/orion-header.svg" alt="Orion — Research, Systems, Intelligence" width="100%" />
+</div>
 
-**Research-minded Systems Engineer**
+<div align="center">
+  <br />
+  <strong>Research-minded Systems Engineer</strong><br />
+  <sub>Communications Engineering · AI · ML Systems</sub>
+  <br /><br />
+  <a href="https://jiale-li-orion.github.io">Website</a> &nbsp;·&nbsp;
+  <a href="https://github.com/jiale-li-orion?tab=repositories">Repositories</a> &nbsp;·&nbsp;
+  <a href="https://github.com/jiale-li-orion">GitHub</a>
+</div>
 
-I build AI systems and investigate the mechanisms behind their behavior.
+---
 
-My interests lie at the intersection of machine learning, systems, and intelligence.
+I build AI systems and investigate the mechanisms behind their behavior. My interests sit where **machine learning, systems, and intelligence** meet.
 
-### Current interests
+## Research directions
 
-- **Learning & inference dynamics** — How representations, capabilities, and generalization evolve through training and inference.
-- **Speculative computation** — Preparing computation for uncertain futures and enabling more adaptive intelligent systems.
-- **Multimodal AI systems** — Efficient inference infrastructure for real-time and interactive models.
-- **High-performance computing** — Model serving, runtime systems, GPU computing, and performance engineering.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Learning &amp; Inference Dynamics</strong><br />
+      <sub>How representations, capabilities, and generalization evolve through training and inference.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Speculative Computation</strong><br />
+      <sub>Preparing computation for uncertain futures and making interactive systems more adaptive.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Multimodal AI Systems</strong><br />
+      <sub>Inference infrastructure for real-time, interactive, and multimodal models.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong>High-Performance Computing</strong><br />
+      <sub>Serving runtimes, GPU computing, profiling, and performance engineering.</sub>
+    </td>
+  </tr>
+</table>
 
-### Building
+## Selected work
 
-Currently exploring multimodal inference systems and new ways to make intelligent systems more adaptive.
+A few public projects that show what I build. Much of my day-to-day engineering happens in private environments, so this is a selective window, not a complete activity log.
 
-Some of my engineering work happens in private environments and cannot be shared publicly. I document the underlying ideas and share reproducible work whenever possible.
+| Project | What it explores |
+|:--|:--|
+| [**sglang-omni**](https://github.com/jiale-li-orion/sglang-omni) | High-performance serving runtime for interactive multimodal systems. |
+| [**Wayfarer**](https://github.com/jiale-li-orion/Wayfarer) | An open-world workspace for humans and agents. |
+| [**arch-thinking-skill**](https://github.com/jiale-li-orion/arch-thinking-skill) | Deep architectural understanding and maintainable codebase memory for agents. |
+| [**OpenViking**](https://github.com/jiale-li-orion/OpenViking) | Open-source work on agent context and memory infrastructure. |
+| [**Orion**](https://github.com/jiale-li-orion/jiale-li-orion.github.io) | A personal space for research, engineering, writing, and evolving ideas. |
 
-### Research philosophy
+## How I work
 
-I am interested not only in making systems work better, but in understanding why they work, where their limitations come from, and which assumptions can be challenged.
+I care not only about making systems work better, but about understanding **why they work**, where their limitations come from, and which assumptions can be challenged.
 
-I enjoy connecting ideas across disciplines, turning observations into hypotheses, and using experiments and engineering to test them.
+I like turning observations into hypotheses, connecting ideas across disciplines, and using experiments and engineering to test them. I try to keep the path from question to evidence visible, including revisions and dead ends.
 
-### Beyond code
+## Beyond code
 
-I maintain **[Orion](https://github.com/jiale-li-orion/jiale-li-orion.github.io)**, a personal space for research, engineering, writing, and the evolution of ideas.
+[**Orion — a personal research space**](https://jiale-li-orion.github.io) is where I collect longer-form writing and let ideas develop over time.
 
-*The stars are there. The constellation depends on where you stand.*
+<sub>Some work cannot be shared publicly. I describe it only at a level that respects confidentiality, and share reproducible artifacts whenever possible.</sub>
+
+---
+
+<div align="center">
+  <sub><em>The stars are there. The constellation depends on where you stand.</em></sub>
+</div>
